@@ -4,82 +4,9 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Добавить бота в беседу</title>
-  <style>
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-    body {
-      min-height: 100vh;
-      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-      background: linear-gradient(145deg, #0f0f1a 0%, #1a1a2e 50%, #16213e 100%);
-      color: #e8e8e8;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      padding: 24px;
-      text-align: center;
-    }
-    .card {
-      background: rgba(255, 255, 255, 0.04);
-      border: 1px solid rgba(255, 255, 255, 0.08);
-      border-radius: 16px;
-      padding: 2.5rem;
-      max-width: 400px;
-      box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
-    }
-    h1 {
-      font-size: 1.5rem;
-      font-weight: 600;
-      margin-bottom: 0.75rem;
-      letter-spacing: -0.02em;
-    }
-    .sub {
-      color: #94a3b8;
-      font-size: 0.95rem;
-      line-height: 1.5;
-      margin-bottom: 2rem;
-    }
-    .features {
-      list-style: none;
-      margin-bottom: 2rem;
-      text-align: left;
-    }
-    .features li {
-      padding: 0.6rem 0;
-      padding-left: 2rem;
-      position: relative;
-      color: #cbd5e1;
-      font-size: 0.9rem;
-    }
-    .features li::before {
-      content: "✓";
-      position: absolute;
-      left: 0;
-      color: #22c55e;
-      font-weight: bold;
-      font-size: 1rem;
-    }
-    .hint {
-      background: rgba(59, 130, 246, 0.15);
-      border: 1px solid rgba(59, 130, 246, 0.3);
-      border-radius: 10px;
-      padding: 1rem;
-      font-size: 0.85rem;
-      color: #93c5fd;
-      line-height: 1.5;
-      text-align: center;
-    }
-  </style>
 </head>
 <body>
-  <div class="card">
-    <h1>Чат-бот для бесед</h1>
-    <p class="sub">Добавьте бота в беседу — он начнёт работать сразу</p>
-    <ul class="features">
-      <li>Модерация сообщений</li>
-      <li>Рассылка по всем беседам</li>
-      <li>Один бот — все ваши чаты</li>
-    </ul>
-    <p class="hint">Выберите беседу в интерфейсе VK выше</p>
-  </div>
+  <p>Страница отдаётся через <code>python web_server.py</code> с данными из .env (SITE_URL, VK_APP_ID, VK_GROUP_ID).</p>
+  <p>Запустите <code>web_server.py</code> и настройте Nginx proxy на порт 5000.</p>
 </body>
 </html>
