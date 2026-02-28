@@ -1,0 +1,15 @@
+[Unit]
+Description=VK bot (Long Poll, moderation, broadcast)
+After=network.target
+
+[Service]
+Type=simple
+User=root
+WorkingDirectory=/root/VKbotDarkkrab
+Environment=PATH=/root/VKbotDarkkrab/venv/bin:/usr/local/bin:/usr/bin:/bin
+ExecStart=/root/VKbotDarkkrab/venv/bin/python main.py
+Restart=always
+RestartSec=10
+
+[Install]
+WantedBy=multi-user.target

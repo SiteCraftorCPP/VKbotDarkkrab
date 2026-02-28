@@ -1,0 +1,15 @@
+[Unit]
+Description=VK bot add-to-chat page (Flask)
+After=network.target
+
+[Service]
+Type=simple
+User=root
+WorkingDirectory=/root/VKbotDarkkrab
+Environment=PATH=/root/VKbotDarkkrab/venv/bin:/usr/local/bin:/usr/bin:/bin
+ExecStart=/root/VKbotDarkkrab/venv/bin/python web_server.py
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target
